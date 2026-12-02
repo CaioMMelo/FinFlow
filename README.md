@@ -1,6 +1,6 @@
 # 💸 FinFlow — Gestão Financeira Inteligente & Offline-First
 
-> Aplicativo móvel enterprise de finanças pessoais desenvolvido em **Flutter** com **Clean Architecture (Feature-First)**, persistência criptografada **Offline-First (AES-256 / SQLCipher)**, inteligência artificial generativa com **Function Calling (Google Gemini SDK)**, reconhecimento de recibos via **OCR On-Device (Google ML Kit)** e conformidade rigorosa com a **LGPD** e padrões de segurança do setor público.
+> Aplicativo móvel enterprise de finanças pessoais desenvolvido em **Flutter** com **Clean Architecture (Feature-First)**, persistência criptografada **Offline-First (AES-256 / SQLCipher)**, inteligência artificial generativa com **Function Calling (Google Gemini SDK)**, reconhecimento de recibos via **OCR On-Device (Google ML Kit)** e conformidade rigorosa com a **LGPD** e padrões de segurança.
 
 ---
 
